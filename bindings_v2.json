@@ -1,0 +1,42 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Use Google Drive",
+      "activityId": "GoogleDriveApplicationScope_1",
+      "resource": "Connection",
+      "key": "1e853bef-b991-499c-bce6-31cd7df022c8",
+      "id": "Connection1e853bef-b991-499c-bce6-31cd7df022c81e853bef-b991-499c-bce6-31cd7df022c8False",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "1e853bef-b991-499c-bce6-31cd7df022c8",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used."
+        }
+      },
+      "metadata": {
+        "UseConnectionService": "True",
+        "Connector": "uipath-google-drive"
+      }
+    },
+    {
+      "activityDisplayName": "Use Gmail",
+      "activityId": "GmailApplicationCard_1",
+      "resource": "Connection",
+      "key": "uipath-google-gmail",
+      "id": "Connectionuipath-google-gmail384bdf4b-6c86-4cab-beb3-dff8d4cdb011False",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "384bdf4b-6c86-4cab-beb3-dff8d4cdb011",
+          "isExpression": false,
+          "displayName": "Connection"
+        }
+      },
+      "metadata": {
+        "UseConnectionService": "True",
+        "Connector": "uipath-google-gmail"
+      }
+    }
+  ]
+}
